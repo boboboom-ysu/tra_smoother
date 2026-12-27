@@ -1,0 +1,369 @@
+{
+  "source": "E:\\Bo\\Desktop\\TR2P\\PointMark\\joints\\13\\20261030_111720.csv",
+  "index_base": 0,
+  "boundary_policy": "shared",
+  "breakpoints": [
+    172,
+    191,
+    385,
+    470,
+    530,
+    790,
+    943,
+    970,
+    1184,
+    1830,
+    2131,
+    2205,
+    2437,
+    2576,
+    2618,
+    2663,
+    2711,
+    3016,
+    3210,
+    3282,
+    3333,
+    3628,
+    4157,
+    4588,
+    4684,
+    4947,
+    5033,
+    5271,
+    5644,
+    5851,
+    6328,
+    6689,
+    6938
+  ],
+  "segments": [
+    {
+      "segment": 1,
+      "file": "segment_001.csv",
+      "start_index": 0,
+      "end_index": 172,
+      "samples": 173,
+      "start_seq": "0",
+      "end_seq": "172"
+    },
+    {
+      "segment": 2,
+      "file": "segment_002.csv",
+      "start_index": 172,
+      "end_index": 191,
+      "samples": 20,
+      "start_seq": "172",
+      "end_seq": "191"
+    },
+    {
+      "segment": 3,
+      "file": "segment_003.csv",
+      "start_index": 191,
+      "end_index": 385,
+      "samples": 195,
+      "start_seq": "191",
+      "end_seq": "385"
+    },
+    {
+      "segment": 4,
+      "file": "segment_004.csv",
+      "start_index": 385,
+      "end_index": 470,
+      "samples": 86,
+      "start_seq": "385",
+      "end_seq": "470"
+    },
+    {
+      "segment": 5,
+      "file": "segment_005.csv",
+      "start_index": 470,
+      "end_index": 530,
+      "samples": 61,
+      "start_seq": "470",
+      "end_seq": "530"
+    },
+    {
+      "segment": 6,
+      "file": "segment_006.csv",
+      "start_index": 530,
+      "end_index": 790,
+      "samples": 261,
+      "start_seq": "530",
+      "end_seq": "790"
+    },
+    {
+      "segment": 7,
+      "file": "segment_007.csv",
+      "start_index": 790,
+      "end_index": 943,
+      "samples": 154,
+      "start_seq": "790",
+      "end_seq": "943"
+    },
+    {
+      "segment": 8,
+      "file": "segment_008.csv",
+      "start_index": 943,
+      "end_index": 970,
+      "samples": 28,
+      "start_seq": "943",
+      "end_seq": "970"
+    },
+    {
+      "segment": 9,
+      "file": "segment_009.csv",
+      "start_index": 970,
+      "end_index": 1184,
+      "samples": 215,
+      "start_seq": "970",
+      "end_seq": "1184"
+    },
+    {
+      "segment": 10,
+      "file": "segment_010.csv",
+      "start_index": 1184,
+      "end_index": 1830,
+      "samples": 647,
+      "start_seq": "1184",
+      "end_seq": "1830"
+    },
+    {
+      "segment": 11,
+      "file": "segment_011.csv",
+      "start_index": 1830,
+      "end_index": 2131,
+      "samples": 302,
+      "start_seq": "1830",
+      "end_seq": "2131"
+    },
+    {
+      "segment": 12,
+      "file": "segment_012.csv",
+      "start_index": 2131,
+      "end_index": 2205,
+      "samples": 75,
+      "start_seq": "2131",
+      "end_seq": "2205"
+    },
+    {
+      "segment": 13,
+      "file": "segment_013.csv",
+      "start_index": 2205,
+      "end_index": 2437,
+      "samples": 233,
+      "start_seq": "2205",
+      "end_seq": "2437"
+    },
+    {
+      "segment": 14,
+      "file": "segment_014.csv",
+      "start_index": 2437,
+      "end_index": 2576,
+      "samples": 140,
+      "start_seq": "2437",
+      "end_seq": "2576"
+    },
+    {
+      "segment": 15,
+      "file": "segment_015.csv",
+      "start_index": 2576,
+      "end_index": 2618,
+      "samples": 43,
+      "start_seq": "2576",
+      "end_seq": "2618"
+    },
+    {
+      "segment": 16,
+      "file": "segment_016.csv",
+      "start_index": 2618,
+      "end_index": 2663,
+      "samples": 46,
+      "start_seq": "2618",
+      "end_seq": "2663"
+    },
+    {
+      "segment": 17,
+      "file": "segment_017.csv",
+      "start_index": 2663,
+      "end_index": 2711,
+      "samples": 49,
+      "start_seq": "2663",
+      "end_seq": "2711"
+    },
+    {
+      "segment": 18,
+      "file": "segment_018.csv",
+      "start_index": 2711,
+      "end_index": 3016,
+      "samples": 306,
+      "start_seq": "2711",
+      "end_seq": "3016"
+    },
+    {
+      "segment": 19,
+      "file": "segment_019.csv",
+      "start_index": 3016,
+      "end_index": 3210,
+      "samples": 195,
+      "start_seq": "3016",
+      "end_seq": "3210"
+    },
+    {
+      "segment": 20,
+      "file": "segment_020.csv",
+      "start_index": 3210,
+      "end_index": 3282,
+      "samples": 73,
+      "start_seq": "3210",
+      "end_seq": "3282"
+    },
+    {
+      "segment": 21,
+      "file": "segment_021.csv",
+      "start_index": 3282,
+      "end_index": 3333,
+      "samples": 52,
+      "start_seq": "3282",
+      "end_seq": "3333"
+    },
+    {
+      "segment": 22,
+      "file": "segment_022.csv",
+      "start_index": 3333,
+      "end_index": 3628,
+      "samples": 296,
+      "start_seq": "3333",
+      "end_seq": "3628"
+    },
+    {
+      "segment": 23,
+      "file": "segment_023.csv",
+      "start_index": 3628,
+      "end_index": 4157,
+      "samples": 530,
+      "start_seq": "3628",
+      "end_seq": "4157"
+    },
+    {
+      "segment": 24,
+      "file": "segment_024.csv",
+      "start_index": 4157,
+      "end_index": 4588,
+      "samples": 432,
+      "start_seq": "4157",
+      "end_seq": "4588"
+    },
+    {
+      "segment": 25,
+      "file": "segment_025.csv",
+      "start_index": 4588,
+      "end_index": 4684,
+      "samples": 97,
+      "start_seq": "4588",
+      "end_seq": "4684"
+    },
+    {
+      "segment": 26,
+      "file": "segment_026.csv",
+      "start_index": 4684,
+      "end_index": 4947,
+      "samples": 264,
+      "start_seq": "4684",
+      "end_seq": "4947"
+    },
+    {
+      "segment": 27,
+      "file": "segment_027.csv",
+      "start_index": 4947,
+      "end_index": 5033,
+      "samples": 87,
+      "start_seq": "4947",
+      "end_seq": "5033"
+    },
+    {
+      "segment": 28,
+      "file": "segment_028.csv",
+      "start_index": 5033,
+      "end_index": 5271,
+      "samples": 239,
+      "start_seq": "5033",
+      "end_seq": "5271"
+    },
+    {
+      "segment": 29,
+      "file": "segment_029.csv",
+      "start_index": 5271,
+      "end_index": 5644,
+      "samples": 374,
+      "start_seq": "5271",
+      "end_seq": "5644"
+    },
+    {
+      "segment": 30,
+      "file": "segment_030.csv",
+      "start_index": 5644,
+      "end_index": 5851,
+      "samples": 208,
+      "start_seq": "5644",
+      "end_seq": "5851"
+    },
+    {
+      "segment": 31,
+      "file": "segment_031.csv",
+      "start_index": 5851,
+      "end_index": 6328,
+      "samples": 478,
+      "start_seq": "5851",
+      "end_seq": "6328"
+    },
+    {
+      "segment": 32,
+      "file": "segment_032.csv",
+      "start_index": 6328,
+      "end_index": 6689,
+      "samples": 362,
+      "start_seq": "6328",
+      "end_seq": "6689"
+    },
+    {
+      "segment": 33,
+      "file": "segment_033.csv",
+      "start_index": 6689,
+      "end_index": 6938,
+      "samples": 250,
+      "start_seq": "6689",
+      "end_seq": "6938"
+    },
+    {
+      "segment": 34,
+      "file": "segment_034.csv",
+      "start_index": 6938,
+      "end_index": 7448,
+      "samples": 511,
+      "start_seq": "6938",
+      "end_seq": "7448"
+    }
+  ],
+  "cartesian_manifest": "E:\\Bo\\Desktop\\TR2P\\PointMark\\output\\segments\\20261030_111720\\manifest.json",
+  "alignment": {
+    "method": "exact_row_identity",
+    "verified_fields": [
+      "seq",
+      "timestamp_ns",
+      "source",
+      "toilet_id",
+      "mode",
+      "t_rel_s"
+    ],
+    "samples": 7449
+  },
+  "joint_units": {
+    "joint1_rad": "rad",
+    "joint2_rad": "rad",
+    "joint3_m": "m",
+    "joint4_rad": "rad",
+    "joint5_rad": "rad",
+    "joint6_rad": "rad"
+  }
+}
